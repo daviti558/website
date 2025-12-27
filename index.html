@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Smile Dental - Your Family Dentist</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Bright Smile Dental</h1>
+            </div>
+            <nav>
+                <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+                <ul id="navMenu">
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('doctors')">Our Doctors</a></li>
+                    <li><a href="#" onclick="showPage('services')">Services</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div id="home" class="page active">
+            <div class="hero">
+                <h2>Welcome to Bright Smile Dental</h2>
+                <p>Your trusted family dentist providing exceptional care for all ages</p>
+                <a href="#" onclick="showPage('contact')" class="cta-button">Schedule an Appointment</a>
+            </div>
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #667eea;">Our Services</h2>
+                <div class="services">
+                    <div class="service-card">
+                        <h3>General Dentistry</h3>
+                        <p>Comprehensive dental care including cleanings, fillings, and preventive treatments</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Cosmetic Dentistry</h3>
+                        <p>Teeth whitening, veneers, and smile makeovers to enhance your appearance</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Orthodontics</h3>
+                        <p>Braces and Invisalign to straighten teeth and correct bite issues</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Pediatric Dentistry</h3>
+                        <p>Gentle, specialized care for children in a friendly environment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="doctors" class="page">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #667eea;">Meet Our Doctors</h2>
+                <div class="doctors-grid">
+                    <div class="doctor-card">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop" alt="Dr. Sarah Smith" class="doctor-image">
+                        <div class="doctor-info">
+                            <h3>Dr. Sarah Smith</h3>
+                            <div class="title">General Dentist & Practice Owner</div>
+                            <div class="specialty">General Dentistry, Cosmetic Dentistry</div>
+                            <p>Dr. Smith has over 15 years of experience in general and cosmetic dentistry. She graduated from the University of California School of Dentistry and is passionate about creating beautiful, healthy smiles for her patients.</p>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop" alt="Dr. Michael Johnson" class="doctor-image">
+                        <div class="doctor-info">
+                            <h3>Dr. Michael Johnson</h3>
+                            <div class="title">Orthodontist</div>
+                            <div class="specialty">Orthodontics, Invisalign</div>
+                            <p>Dr. Johnson specializes in orthodontics and has helped thousands of patients achieve their perfect smile. He is certified in Invisalign and traditional braces, with 12 years of experience in the field.</p>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=400&fit=crop" alt="Dr. Priya Patel" class="doctor-image">
+                        <div class="doctor-info">
+                            <h3>Dr. Priya Patel</h3>
+                            <div class="title">Pediatric Dentist</div>
+                            <div class="specialty">Pediatric Dentistry</div>
+                            <p>Dr. Patel is dedicated to providing gentle, compassionate care for children of all ages. She completed her pediatric dentistry residency at Boston Children's Hospital and loves making dental visits fun for kids.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="services" class="page">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #667eea;">Our Services</h2>
+                <div class="services">
+                    <div class="service-card">
+                        <h3>Preventive Care</h3>
+                        <p>Regular cleanings, exams, X-rays, and fluoride treatments to keep your teeth healthy</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Restorative Dentistry</h3>
+                        <p>Fillings, crowns, bridges, and dentures to restore damaged or missing teeth</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Cosmetic Dentistry</h3>
+                        <p>Teeth whitening, veneers, bonding, and smile makeovers</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Orthodontics</h3>
+                        <p>Traditional braces and Invisalign clear aligners</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Pediatric Dentistry</h3>
+                        <p>Specialized care for children including preventive care and education</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Emergency Dental Care</h3>
+                        <p>Immediate care for dental emergencies and urgent situations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="contact" class="page">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #667eea;">Contact Us</h2>
+                <div style="max-width: 600px; margin: 0 auto; background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                    <p style="text-align: center; margin-bottom: 2rem;">We'd love to hear from you! Call us or visit our office to schedule an appointment.</p>
+                    <div class="contact-item" style="margin-bottom: 1.5rem;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 24px; height: 24px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                        <strong>Phone:</strong> (555) 123-4567
+                    </div>
+                    <div class="contact-item" style="margin-bottom: 1.5rem;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 24px; height: 24px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        <strong>Email:</strong> info@brightsmile.com
+                    </div>
+                    <div class="contact-item" style="margin-bottom: 1.5rem;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 24px; height: 24px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <strong>Address:</strong> 123 Dental Way, Suite 100, Springfield, ST 12345
+                    </div>
+                    <div class="contact-item">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 24px; height: 24px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <strong>Hours:</strong> Mon-Fri: 8am-6pm, Sat: 9am-2pm
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bright Smile Dental</h3>
+                    <p>Your trusted family dentist providing exceptional dental care for all ages.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                        <span>(555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        <span>info@brightsmile.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        </svg>
+                        <span>123 Dental Way, Suite 100<br>Springfield, ST 12345</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Office Hours</h3>
+                    <p>Monday - Friday: 8:00 AM - 6:00 PM<br>
+                    Saturday: 9:00 AM - 2:00 PM<br>
+                    Sunday: Closed</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bright Smile Dental. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
